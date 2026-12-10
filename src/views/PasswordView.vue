@@ -1,13 +1,7 @@
 <script setup lang="ts">
-  import { computed, onBeforeMount, onMounted, onUnmounted, ref, watch } from 'vue';
-  import { InputRow, type InputCell } from '@/types/PandaRoyalTypes';
+  import { onMounted, onUnmounted, ref } from 'vue';
   import SquareButton from '@/components/common/SquareButton.vue';
   import ScalingContainer from '@/components/common/ScalingContainer.vue';
-  import IntegerInput from '@/components/common/IntegerInput.vue';
-  import CheatSheet from '@/components/panda-royale/CheatSheet.vue';
-  import EraserIcon from '@/components/icons/EraserIcon.vue';
-  import { useFontStore } from '@/stores/fontStore';
-  import Modal from '@/components/common/Modal.vue';
   import { useI18n } from 'vue-i18n';
   import { usePasswordStore } from '@/stores/passwordStore';
   import TackIcon from '@/components/icons/password/TackIcon.vue';

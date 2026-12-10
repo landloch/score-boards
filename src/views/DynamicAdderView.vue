@@ -1,6 +1,5 @@
 <script setup lang="ts">
   import Header from '@/components/dynamic-adder/Header.vue';
-  import IntegerInput from '@/components/common/IntegerInput.vue';
   import { useFontStore } from '@/stores/fontStore';
   import { useDynamicAdderStore } from '@/stores/dynamicAdderStore';
   import TrashIcon from '@/components/icons/TrashIcon.vue';
@@ -10,7 +9,6 @@
   import AddRowIcon from '@/components/icons/dynamicAdder/AddRowIcon.vue';
   import ScalingContainer from '@/components/common/ScalingContainer.vue';
   import MathInput from '@/components/dynamic-adder/MathInput.vue';
-  import { evaluateExpression } from '@/utils/MathMagic';
 
   const fontStore = useFontStore();
   const dynamicAdder = useDynamicAdderStore();
