@@ -47,7 +47,7 @@
     :style="{
       zoom: scale,
       width: width + 'px',
-      height: height + 'px',
+      minHeight: height + 'px',
     }"
   >
     <slot></slot>

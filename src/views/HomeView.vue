@@ -8,7 +8,7 @@
 
 <template>
   <div class="backdrop">
-    <ScalingContainer :height="542" :width="382">
+    <ScalingContainer :height="700" :width="400">
       <div class="header">
         <span></span>
         <span>{{ $t("app.title") }}</span>

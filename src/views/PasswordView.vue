@@ -72,7 +72,7 @@
 
 <template>
   <div class="backdrop">
-    <ScalingContainer :height="900" :width="420">
+    <ScalingContainer :height="840" :width="420">
       <div class="game-layout">
         <Header />
 
@@ -228,7 +228,6 @@
     width: 100vw;
     height: 100vh;
     display: flex;
-    align-items: center;
     justify-content: center;
     overflow: hidden;
   }
