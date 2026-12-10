@@ -327,7 +327,7 @@
   }
 
   .keys button:focus-visible {
-    outline: 2px solid #a87ad1;
+    outline: 2px solid #b5e66c;
     outline-offset: 2px;
   }
 
@@ -343,12 +343,12 @@
   }
 
   .keys .done {
-    border-color: #7942b8;
-    background: #7942b8;
-    color: #fff;
+    border-color: #b5e66c;
+    background: #b5e66c;
+    color: #182014;
   }
 
   .keys .done:active {
-    background: #6938a2;
+    background: #a4d75b;
   }
 </style>
