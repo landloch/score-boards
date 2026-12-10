@@ -75,7 +75,6 @@
     <ScalingContainer :height="840" :width="420">
       <div class="game-layout">
         <Header />
-
         <section class="settings-panel" aria-label="Configurações da senha">
           <label class="setting">
             <span>Cores</span>
@@ -191,7 +190,10 @@
               <h2>Seleção de cores:</h2>
             </div>
           </div>
-          <div class="palette">
+          <div
+            class="palette"
+            :style="{ gridTemplateColumns: `repeat(${getBalancedColumnCount(passwordStore.colorOptions.length, 7)}, minmax(0, 1fr))` }"
+          >
             <SquareButton
               v-for="(option, index) in passwordStore.colorOptions"
               :key="index"
@@ -236,8 +238,8 @@
     height: 100%;
     display: flex;
     flex-direction: column;
-    gap: 16px;
-    padding: 14px 12px;
+    gap: 0;
+    padding: 14px 0;
     color: #e8eee8;
     font-family: "Noto Sans", sans-serif;
   }
@@ -245,17 +247,18 @@
   .settings-panel,
   .guess-panel,
   .palette-panel {
-    border: 1px solid #354a40;
-    border-radius: 16px;
-    background: #1d2c27;
-    box-shadow: 0 7px 22px rgb(0 0 0 / 28%);
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
   }
 
   .settings-panel {
     display: grid;
     grid-template-columns: 2fr 2fr 2fr 1fr;
     gap: 8px;
-    padding: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #35473f;
   }
 
   .setting {
@@ -304,7 +307,8 @@
     flex: 1;
     min-height: 0;
     flex-direction: column;
-    padding: 18px 16px 14px;
+    padding: 12px 0;
+    border-bottom: 1px solid #35473f;
   }
 
   .section-heading,
@@ -390,7 +394,7 @@
 
   .active-row {
     display: block;
-    min-height: 52px;
+    /* min-height: 52px; */
     border: 1px dashed #687e70;
     background: #17241f;
   }
@@ -442,7 +446,7 @@
   }
 
   .palette-panel {
-    padding: 14px 14px 16px;
+    padding: 12px 0 0;
   }
 
   .palette-heading {
@@ -456,9 +460,8 @@
   }
 
   .palette {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    justify-items: center;
     gap: 8px;
   }
 
