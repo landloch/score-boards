@@ -10,6 +10,7 @@
       <h1>{{ $t('generic-score-sheet.title') }}</h1>
     </div>
     <span class="right-element">
+      <slot name="actions" />
       <Settings />
     </span>
   </div>
@@ -32,6 +33,9 @@
 
   .right-element {
     justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 4px;
   }
 
   h1 {

@@ -22,7 +22,7 @@
     "decimal-separator": "."
   },
   "generic-score-sheet": {
-    "title": "Generic Score Sheet",
+    "title": "Score Calculator",
     "player-placeholder": "P",
     "row-placeholder": "R"
   },

@@ -22,7 +22,7 @@
     "decimal-separator": ","
   },
   "generic-score-sheet": {
-    "title": "Folha de Pontos Genérica",
+    "title": "Calculadora de Pontos",
     "player-placeholder": "J",
     "row-placeholder": "L"
   },
