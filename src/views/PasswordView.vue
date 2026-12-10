@@ -72,7 +72,7 @@
 
 <template>
   <div class="backdrop">
-    <ScalingContainer :height="600" :width="320">
+    <ScalingContainer :height="750" :width="420">
       <div class="game-layout">
         <Header />
         <section class="settings-panel" aria-label="Configurações da senha">
@@ -126,7 +126,7 @@
               >
                 <div
                   class="guess-peg-grid"
-                  :style="{ gridTemplateColumns: `repeat(${getBalancedColumnCount(prevAttempt.length, 6)}, minmax(0, 1fr))` }"
+                  :style="{ gridTemplateColumns: `repeat(${getBalancedColumnCount(prevAttempt.length, 8)}, minmax(0, 1fr))` }"
                 >
                   <span
                     v-for="(colorIndex, index) in prevAttempt"
@@ -160,7 +160,7 @@
             <div class="guess-row active-row">
               <div
                 class="guess-peg-grid"
-                :style="{ gridTemplateColumns: `repeat(${getBalancedColumnCount(attempt.length, 6)}, minmax(0, 1fr))` }"
+                :style="{ gridTemplateColumns: `repeat(${getBalancedColumnCount(attempt.length, 8)}, minmax(0, 1fr))` }"
               >
                 <PegHole
                   v-for="(colorIndex, index) in attempt"
@@ -192,7 +192,7 @@
           </div>
           <div
             class="palette"
-            :style="{ gridTemplateColumns: `repeat(${getBalancedColumnCount(passwordStore.colorOptions.length, 7)}, minmax(0, 1fr))` }"
+            :style="{ gridTemplateColumns: `repeat(${getBalancedColumnCount(passwordStore.colorOptions.length, 8)}, minmax(0, 1fr))` }"
           >
             <SquareButton
               v-for="(option, index) in passwordStore.colorOptions"
