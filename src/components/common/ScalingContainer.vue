@@ -56,7 +56,7 @@
 
 <style scoped>
   .container {
-    padding:10px;
+    /* padding:10px; */
     z-index: 1;
     text-align: center;
     vertical-align: middle;

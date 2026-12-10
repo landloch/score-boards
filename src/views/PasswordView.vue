@@ -72,7 +72,7 @@
 
 <template>
   <div class="backdrop">
-    <ScalingContainer :height="840" :width="420">
+    <ScalingContainer :height="600" :width="320">
       <div class="game-layout">
         <Header />
         <section class="settings-panel" aria-label="Configurações da senha">
@@ -239,7 +239,6 @@
     display: flex;
     flex-direction: column;
     gap: 0;
-    padding: 14px 0;
     color: #e8eee8;
     font-family: "Noto Sans", sans-serif;
   }
@@ -463,6 +462,7 @@
     display: grid;
     justify-items: center;
     gap: 8px;
+    margin-bottom: 8px;
   }
 
   .palette :deep(.color-button) {
