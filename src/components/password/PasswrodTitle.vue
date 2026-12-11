@@ -4,7 +4,7 @@
 
 <template>
   <div class="title-card">
-    <h1>SENHA</h1>
+    <h1>{{  $t('password.title').toUpperCase() }}</h1>
   </div>
 </template>
 

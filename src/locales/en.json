@@ -21,11 +21,6 @@
     "done": "Done",
     "decimal-separator": "."
   },
-  "generic-score-sheet": {
-    "title": "Score Calculator",
-    "player-placeholder": "P",
-    "row-placeholder": "R"
-  },
   "panda-royale": {
     "table-header": {
       "round": "Round",
@@ -52,5 +47,19 @@
   "noch-mal": {
     "title": "Encore!",
     "clear-sheet": "Erase all?"
+  },
+  "generic-score-sheet": {
+    "title": "Score Calculator",
+    "player-placeholder": "P",
+    "row-placeholder": "R"
+  },
+  "password": {
+    "title": "Password",
+    "attempts": "Attempts",
+    "color-selection": "Color selection",
+    "colors": "Colors",
+    "length": "Length",
+    "repetitions": "Repetitions",
+    "hint": "Choose the tacks and fill each space to start"
   }
 }

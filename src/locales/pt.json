@@ -21,11 +21,6 @@
     "done": "Pronto",
     "decimal-separator": ","
   },
-  "generic-score-sheet": {
-    "title": "Calculadora de Pontos",
-    "player-placeholder": "J",
-    "row-placeholder": "L"
-  },
   "panda-royale": {
     "table-header": {
       "round": "Rodada",
@@ -52,5 +47,19 @@
   "noch-mal": {
     "title": "PLENUS",
     "clear-sheet": "Apagar tudo?"
+  },
+  "generic-score-sheet": {
+    "title": "Calculadora de Pontuação",
+    "player-placeholder": "J",
+    "row-placeholder": "L"
+  },
+  "password": {
+    "title": "Senha",
+    "attempts": "Tentativas",
+    "color-selection": "Seleção de cores",
+    "colors": "Cores",
+    "length": "Tamanho",
+    "repetitions": "Repeticiones",
+    "hint": "Escolha as tachinhas e preencha cada espaço para começar"
   }
 }

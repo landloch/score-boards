@@ -3,7 +3,6 @@
   import { InputRow, type InputCell } from '@/types/PandaRoyalTypes';
   import SquareButton from '@/components/common/SquareButton.vue';
   import ScalingContainer from '@/components/common/ScalingContainer.vue';
-  import IntegerInput from '@/components/common/IntegerInput.vue';
   import CheatSheet from '@/components/panda-royale/CheatSheet.vue';
   import Header from '@/components/panda-royale/Header.vue';
   import EraserIcon from '@/components/icons/EraserIcon.vue';

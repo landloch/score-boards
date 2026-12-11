@@ -77,21 +77,21 @@
         <Header />
         <section class="settings-panel" aria-label="Configurações da senha">
           <label class="setting">
-            <span>Cores</span>
+            <span>{{  $t('password.colors') }}</span>
             <input
               type="number"
               v-model="passwordStore.colorOptionsCount"
             />
           </label>
           <label class="setting">
-            <span>Tamanho</span>
+            <span>{{  $t('password.attempts') }}</span>
             <input
               type="number"
               v-model="passwordStore.passwordLength"
             />
           </label>
           <label class="setting repeat-setting">
-            <span>Repetições</span>
+            <span>{{  $t('password.repetitions') }}</span>
             <input
               type="checkbox"
               v-model="passwordStore.allowRepeats"
@@ -112,7 +112,7 @@
         <section class="guess-panel" aria-label="Histórico de tentativas">
           <div class="section-heading">
             <div>
-              <h2>Tentativas:</h2>
+              <h2>{{  $t('password.attempts') }}:</h2>
             </div>
             <span class="attempt-count">{{ passwordStore.attempts.length }}</span>
           </div>
@@ -152,7 +152,7 @@
             </div>
 
             <p v-if="passwordStore.attempts.length === 0" class="empty-hint">
-              Escolha as tachas e preencha cada espaço para começar.
+              {{  $t('password.hint') }}
             </p>
           </div>
 
@@ -187,7 +187,7 @@
         <section class="palette-panel" aria-label="Escolha uma cor">
           <div class="palette-heading">
             <div>
-              <h2>Seleção de cores:</h2>
+              <h2>{{  $t('password.color-selection') }}:</h2>
             </div>
           </div>
           <div
@@ -232,6 +232,7 @@
     display: flex;
     justify-content: center;
     overflow: hidden;
+    padding: 8px 0;
   }
 
   .game-layout {
@@ -445,7 +446,7 @@
   }
 
   .palette-panel {
-    padding: 12px 0 0;
+    padding: 4px 0 0;
   }
 
   .palette-heading {
@@ -462,7 +463,6 @@
     display: grid;
     justify-items: center;
     gap: 8px;
-    margin-bottom: 8px;
   }
 
   .palette :deep(.color-button) {

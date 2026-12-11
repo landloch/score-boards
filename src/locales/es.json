@@ -2,7 +2,7 @@
   "app": {
     "title": "BG Hoja de Puntuación"
   },
-   "modal": {
+  "modal": {
     "yes": "Si",
     "no": "No",
     "close": "Cerrar",
@@ -20,11 +20,6 @@
     "clear": "Borrar",
     "done": "Listo",
     "decimal-separator": "."
-  },
-  "generic-score-sheet": {
-    "title": "Generic Score Sheet",
-    "player-placeholder": "P",
-    "row-placeholder": "R"
   },
   "panda-royale": {
     "table-header": {
@@ -52,5 +47,19 @@
   "noch-mal": {
     "title": "PLENUS",
     "clear-sheet": "Borrar la hoja?"
+  },
+  "generic-score-sheet": {
+    "title": "Calculadora de Puntuación",
+    "player-placeholder": "J",
+    "row-placeholder": "L"
+  },
+  "password": {
+    "title": "Contraseña",
+    "attempts": "Intentos",
+    "color-selection": "Selección de colores",
+    "colors": "Colores",
+    "length": "Tamaño",
+    "repetitions": "Repetitions",
+    "hint": "Elige las tachuelas y rellena cada espacio para comenzar"
   }
 }
